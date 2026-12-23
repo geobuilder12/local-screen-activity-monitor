@@ -1,0 +1,34 @@
+{
+  "projects": [
+    {
+      "name": "The Turn",
+      "patterns": ["the turn", "theturn", "the-turn"]
+    },
+    {
+      "name": "Yard IQ",
+      "patterns": ["yard iq", "yardiq", "yard-iq"]
+    },
+    {
+      "name": "Game",
+      "patterns": ["steam", "elden ring", "baldur's gate", "minecraft", "league of legends"]
+    },
+    {
+      "name": "Leisure",
+      "patterns": [
+        "youtube",
+        "netflix",
+        "twitch",
+        "reddit",
+        "twitter",
+        "x.com",
+        "facebook",
+        "instagram",
+        "spotify",
+        "discord"
+      ]
+    }
+  ],
+  "leisure_from_vision": ["watching", "browsing social", "playing game", "streaming video"],
+  "default_project": "Other",
+  "ambiguous_default": true
+}
